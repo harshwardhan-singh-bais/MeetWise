@@ -1,0 +1,54 @@
+# MeetSynth Backend Requirements (Free & Open Source Only)
+# Core Web Framework
+fastapi
+uvicorn[standard]
+
+# Audio Processing & STT (Free/Open Source)
+openai-whisper
+pydub
+soundfile
+ffmpeg-python
+librosa
+
+# Speaker Diarization & Audio ML
+pyannote.audio
+torch
+torchaudio
+
+# NLP & LLMs (Open Source)
+transformers
+sentence-transformers
+spacy
+scikit-learn
+regex
+
+# Notion Integration (Official SDK is free)
+notion-client
+
+# Database (optional, for metadata)
+sqlalchemy
+psycopg2-binary
+pymongo
+
+# Task Scheduling & Caching
+apscheduler
+redis
+
+# Logging & Monitoring
+loguru
+
+# Utilities
+python-dotenv
+requests
+httpx
+
+# Optional: Sentiment Analysis, Language Detection
+textblob
+langdetect
+
+# Optional: Docker support
+python-multipart
+
+# Testing
+pytest
+httpx[cli]
